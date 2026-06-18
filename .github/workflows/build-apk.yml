@@ -33,6 +33,7 @@ jobs:
 
       - name: Build APK
         run: |
+          npx cap sync
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
