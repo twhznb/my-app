@@ -28,9 +28,6 @@ jobs:
       - name: Install npm dependencies
         run: npm ci
 
-      - name: Build Web App
-        run: npm run build
-
       - name: Copy web app to Android
         run: npx cap copy android
 
