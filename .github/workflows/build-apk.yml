@@ -31,6 +31,9 @@ jobs:
       - name: Copy web app to Android
         run: npx cap copy android
 
+      - name: Delete Unsupported SVG Icon
+        run: rm -f android/app/src/main/res/drawable/icon.svg
+
       - name: Build APK
         run: |
           npx cap sync
